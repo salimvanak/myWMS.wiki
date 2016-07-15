@@ -1,9 +1,11 @@
 Welcome to the myWMS wiki!
 
 #Setting up PostgreSQL
-1. install PostgreSQL 9.x or higher.
+1. Install PostgreSQL 9.x or higher.
 1. Create a new role named 'jboss' with password 'jboss'
+    `createuser jboss -w`
 1. Create a new database named 'los_reference' with owner 'jboss'
+    `createdb los_reference -O jboss`
 
 #Setting up WildFly Application Server.
 1. Install the latest Java SE JDK from `http://www.oracle.com/technetwork/java/javase/overview/index.html`
