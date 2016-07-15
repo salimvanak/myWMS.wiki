@@ -1,5 +1,3 @@
-Welcome to the myWMS wiki!
-
 #Setting up PostgreSQL
 1. Install PostgreSQL 9.x or higher.
 1. Create a new role named 'jboss' with password 'jboss'
