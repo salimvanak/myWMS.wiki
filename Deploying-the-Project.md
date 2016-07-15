@@ -14,6 +14,7 @@
 #Building the project.
 1. Checkout the repository in to a directory, we will call it `$media`
 1. `cp $media/config/wildfly­8­-2/standalone/configuration/standalone.xml $wildfly/standalone/configuration`
+1. `cp $media/config/wildfly­8­-2/standalone/deployments/* $wildfly/standalone/deployments/`
 1. From the repository root, run `./gradlew createSchema` this will create an empty database.
 1. `psql -d los_reference -f $media/server.app/database/initdata-postgres.sql` to populate it with the initial data.
 1. From the repository root, run `./gradlew assemble`
