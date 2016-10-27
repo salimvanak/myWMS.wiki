@@ -15,14 +15,14 @@ This method of setting up the server is now deprecated.  Please use the docker m
 
 #Building the project.
 1. Checkout the repository in to a directory, we will call it `$media`
-1. `cp $media/config/configuration/standalone.xml $wildfly/standalone/configuration`
+1. `cp $media/config/standalone.xml $wildfly/standalone/configuration`
 1. `curl -o $wildfly/standalone/deployments/ https://jdbc.postgresql.org/download/postgresql-9.4-1201.jdbc41.jar`
 1. From the repository root, run `./gradlew createSchema` this will create an empty database.
 1. `psql -d los_reference -f $media/server.app/database/initdata-postgres.sql` to populate it with the initial data.
 1. From the repository root, run `./gradlew assemble`
   it will download the build system, and all the dependencies and create a ear archive in the `build/libs/` folder.
 1. `cp $media/build/libs/los_reference.ear $wildfly/standalone/deployments/deployments/`
-1. Start WildFly in standalone mode `$wildfly/bin/standalone.sh`
+1. Start WildFly in standalone mode `$wildfly/bin/standalone.sh--Dpostgrse_uri=localhost:5432 -Dpostgres_db=los_reference`
 1. Open a browser to `http://localhost:8080/los-mobile`. and login as *Username:* admin *Password:* admin
 
 #Developing with Eclipse.
