@@ -6,7 +6,7 @@ Docker is the simplest method to deploy the system.  It will also allow the numb
 #Building the project.
 1. Checkout the repository in to a directory, we will call it `$media`
 1. From the repository root, run `./gradlew buildDocker`.
-  it will download the build system, and all the dependencies and create two docker containers, `mywms/postgres` and `mywms/wildfly`.
+  it will download the build system, and all the dependencies and create two local docker images, `mywms/postgres` and `mywms/wildfly`.
 1. change to the config dir. `cd config`
 1. start the containers with `docker-compose up`
 1. Open a browser to `http://localhost:8080/los-mobile`. and login as *Username:* admin *Password:* admin
