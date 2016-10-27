@@ -1,3 +1,5 @@
+This method of setting up the server is now deprecated.  Please use the docker method.
+
 #Setting up PostgreSQL
 1. Install PostgreSQL 9.x or higher.
 1. Create a new role named 'jboss' with password 'jboss'
@@ -13,8 +15,8 @@
 
 #Building the project.
 1. Checkout the repository in to a directory, we will call it `$media`
-1. `cp $media/config/wildfly­8­-2/standalone/configuration/standalone.xml $wildfly/standalone/configuration`
-1. `cp $media/config/wildfly­8­-2/standalone/deployments/* $wildfly/standalone/deployments/`
+1. `cp $media/config/configuration/standalone.xml $wildfly/standalone/configuration`
+1. `curl -o $wildfly/standalone/deployments/ https://jdbc.postgresql.org/download/postgresql-9.4-1201.jdbc41.jar`
 1. From the repository root, run `./gradlew createSchema` this will create an empty database.
 1. `psql -d los_reference -f $media/server.app/database/initdata-postgres.sql` to populate it with the initial data.
 1. From the repository root, run `./gradlew assemble`
