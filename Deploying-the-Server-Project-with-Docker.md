@@ -12,5 +12,5 @@ Docker is the simplest method to deploy the system.  It will also allow the numb
 1. Open a browser to `http://localhost:8080/los-mobile`. and login as *Username:* admin *Password:* admin
 
 # Developing with Eclipse.
-1. `cd $media/server.app` and then `../gradlew eclipse` will create an eclipse project for the server app.
-1. Open eclipse and import it as an existing project.
+1. `cd $media` and then `../gradlew eclipse` will create an eclipse project for the server app.
+1. Open eclipse and import each of the sub-projects in `$media/server.app` as an existing project.
