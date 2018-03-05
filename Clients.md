@@ -1,9 +1,9 @@
 In MyWMS a client can own any user, material, storage locations, stocks and orders.  Clients are only permitted to work within their own data, the data of other client is not visible.
 
-# The System Client
+## The System Client
 The system client is the default client in the system.  The system client also serves as the owner of non client related data that is available to all clients.  The system client owns everything and can alter data owned by other clients in the system.
 
-# Configuration
+## Configuration
 The client control is used in one of the following ways:
 1. Only the system client.  The remove the functionality if a client and also remove the overhead of different clients in the system.
 
