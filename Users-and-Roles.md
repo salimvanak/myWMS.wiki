@@ -12,4 +12,4 @@ Permissions are granted by assigning a user to one or more roles.
 | Clearing  | Handle clearing events |
 
 ## Users
-Users are required to authenticate (login) when using the system.  User operations are tracked in the system by their username.  For example, on the transaction logs got Stock Units and Unit Loads.
+Users are required to authenticate (login) when using the system.  User operations are tracked in the system by their username.  For example, on the transaction logs of Stock Units and Unit Loads.
