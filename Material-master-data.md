@@ -1,4 +1,4 @@
-##Item units
+## Item units
 Every item is assigned a unit of measure.  This is an abstract unit and simply a place holder for different measurements of stock units.  Most warehouses would have one stock units labeled _pieces_
 
 ## Item data
